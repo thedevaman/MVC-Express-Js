@@ -5,7 +5,7 @@ const app = express()
 app.set('view engine','ejs')
 app.get('/',(req,res)=>{
 
-const users = ['Anil','Akash','Aman'];
+const users = ['Anil','Akash','aman'];
 let data = `<ul>`;
 
 for(let i=0; i<users.length; i++)
